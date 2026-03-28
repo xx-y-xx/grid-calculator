@@ -28,6 +28,7 @@ body {
     line-height: 1;
     font-size: 100%;
 }
+
 ul {
     list-style: none;
 }
@@ -107,6 +108,13 @@ aside {
     grid-area: 1/1/4/2;
 }
 
+.options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 80px);
+    gap: 30px 40px;
+}
+
 .options-heading {
     margin-bottom: 100px;
 }
@@ -141,6 +149,12 @@ aside {
 /* ------------------------------------------ */
 
 /* Calculator styles */
+.calculator{
+    display: grid;
+    grid-template-columns: repeat(5, 80px);
+    grid-template-rows: 120px repeat(4, 80px);
+    gap: 20px;
+}
 
 .calculator__display {
     background-color: var(--bg-primary-darker);
@@ -149,6 +163,10 @@ aside {
     align-items: center;
     padding: 0 20px;
     font-size: 4.25rem;
+
+    grid-column-start: 1;
+    grid-column-end: -1;
+
 }
 
 .calculator__button {
@@ -161,8 +179,14 @@ aside {
     background-color: var(--accent-primary);
 }
 
+.plus{
+    grid-area: 3/4/span 2/5;
+}
+
 .calculator__button-operation_equals {
     background-color: var(--accent-secondary);
+
+    grid-area: 5/4/6/span 2;
 }
 
 /* ------------------------------------------ */
@@ -177,12 +201,13 @@ footer {
 
     grid-area: 3/2/4/3;
 }
+
 footer a {
     text-decoration: underline;
 }
 
 /* ------------------------------------------ */
-.grid-app{
+.grid-app {
     height: 100vh;
     display: grid;
     grid-template-columns: 300px 1fr;
